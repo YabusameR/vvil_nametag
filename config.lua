@@ -22,3 +22,16 @@ Optional mark in front of the name. Another resource can set a player state bag 
 { mark = '◆', color = '#F2C230' } and it is drawn in that color before the name. nil turns it off.
 ]]
 Config.PrefixState = 'vvil_tier'
+
+--[[
+Optional title drawn above the name. Another resource can set a player state bag (name below) to
+{ label = 'King of the town', color = '#FFD24A' }. vvil_casinorank does this for monthly earnings. nil turns it off.
+]]
+Config.TitleState = 'vvil_title'
+
+-- Mark players whose state bag (name below) is true as live, for example with vvil_streamer. nil turns it off
+Config.LiveState = 'streamer'
+Config.LiveColor = '#FF6B6B'
+
+-- Show your own name above your head too, until the player changes it with /myname
+Config.ShowSelf = true
